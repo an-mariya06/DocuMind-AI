@@ -30,7 +30,7 @@ export default function Dashboard() {
     try {
 
       const response = await axios.get(
-        "http://localhost:5000/api/documents",
+        "https://documind-ai-2lly.onrender.com/api/documents",
         {
           headers: {
             Authorization: `Bearer ${token}`

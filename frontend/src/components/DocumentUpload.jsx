@@ -46,7 +46,7 @@ const DocumentUpload = forwardRef(({ onUploadSuccess }, ref) => {
       setDocumentData(null);
 
       const response = await axios.post(
-        "http://localhost:5000/api/documents/upload",
+        "https://documind-ai-2lly.onrender.com/api/documents/upload",
         formData,
         {
           headers: {
