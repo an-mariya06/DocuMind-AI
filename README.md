@@ -147,21 +147,13 @@ http://localhost:5173
 
 ### 🔐 Authentication
 
-**Login Page**
-
 ![Login Page](screenshots/login.png)
-
-**Register Page**
 
 ![Register Page](screenshots/register.png)
 
 ### 📊 Dashboard
 
-**Dashboard – Part 1**
-
 ![Dashboard Part 1](screenshots/dashboard-1.png)
-
-**Dashboard – Part 2**
 
 ![Dashboard Part 2](screenshots/dashboard-2.png)
 
@@ -179,18 +171,11 @@ http://localhost:5173
 
 ### ⚙️ Settings
 
-**Settings – Part 1**
-
 ![Settings Part 1](screenshots/settings-1.png)
-
-**Settings – Part 2**
 
 ![Settings Part 2](screenshots/settings-2.png)
 
-
 ## 🏗️ System Architecture
-
-The following diagram illustrates the architecture and workflow of DocuMind-AI.
 
 ```mermaid
 flowchart TD
@@ -210,7 +195,6 @@ flowchart TD
     J --> D
     D --> B
 ```
-
 
 ## 👩‍💻 Developer
 
