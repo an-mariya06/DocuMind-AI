@@ -178,6 +178,28 @@ http://localhost:5173
 ![Settings Part 2](screenshots/settings-2.png)
 
 
+## 🏗️ System Architecture
+
+The following diagram illustrates the architecture and workflow of DocuMind-AI.
+
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
+    B --> C[Axios API Requests]
+    C --> D[Node.js + Express Backend]
+
+    D --> E[JWT Authentication]
+    D --> F[Document Upload]
+    D --> G[AI Assistant API]
+
+    F --> H[PDF / DOCX Text Extraction]
+    H --> I[MongoDB Database]
+
+    G --> J[Document-Based Question Answering]
+    I --> J
+    J --> D
+    D --> B
+```
 
 
 ## 👩‍💻 Developer
