@@ -11,25 +11,13 @@ const chatRoutes = require("./routes/chatRoutes");
 
 const app = express();
 
+// Middleware
 app.use(cors());
 app.use(express.json());
 
-// MongoDB connection
-mongoose.connect(process.env.MONGO_URI)
-    .then(() => {
-        console.log("MongoDB connected successfully!");
-    })
-    .catch((error) => {
-        console.error("MongoDB connection error:", error.message);
-    });
-
-// Document API routes
+// API Routes
 app.use("/api/documents", documentRoutes);
-
-// Authentication API routes
 app.use("/api/auth", authRoutes);
-
-//AI API routes
 app.use("/api/chat", chatRoutes);
 
 // Home route
@@ -46,8 +34,19 @@ app.use((err, req, res, next) => {
     });
 });
 
-const PORT = 5000;
+// Server configuration
+const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
-    console.log(`Server running on http://localhost:${PORT}`);
-});
+// Connect MongoDB and start server
+mongoose.connect(process.env.MONGO_URI)
+    .then(() => {
+        console.log("MongoDB connected successfully!");
+
+        app.listen(PORT, () => {
+            console.log(`Server running on port ${PORT}`);
+        });
+    })
+    .catch((error) => {
+        console.error("MongoDB connection error:", error.message);
+        process.exit(1);
+    });
