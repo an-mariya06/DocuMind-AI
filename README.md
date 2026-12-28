@@ -198,7 +198,7 @@ flowchart TD
 
 ## 🌐 Live Demo
 
-**Try DocuMind-AI here:** [Launch DocuMind-AI](https://docu-mind-ai-phi-silk.vercel.app/login)
+**Try DocuMind-AI here:** [Launch DocuMind-AI](https://docu-mind-ai-phi-silk.vercel.app/)
 
 **Backend:** [Render API](https://documind-ai-2lly.onrender.com/)
 
