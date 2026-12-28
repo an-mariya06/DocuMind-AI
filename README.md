@@ -131,6 +131,55 @@ http://localhost:5173
 - Document download and deletion.
 - Advanced AI integration.
 
+
+
+## 📸 Application Screenshots
+
+### 🔐 Authentication
+
+**Login Page**
+
+![Login Page](screenshots/login.png)
+
+**Register Page**
+
+![Register Page](screenshots/register.png)
+
+### 📊 Dashboard
+
+**Dashboard – Part 1**
+
+![Dashboard Part 1](screenshots/dashboard-1.png)
+
+**Dashboard – Part 2**
+
+![Dashboard Part 2](screenshots/dashboard-2.png)
+
+### 📁 My Documents
+
+![My Documents](screenshots/my-documents.png)
+
+### 🤖 AI Assistant
+
+![AI Assistant](screenshots/ai-assistant.png)
+
+### 📅 Activity History
+
+![Activity History](screenshots/history.png)
+
+### ⚙️ Settings
+
+**Settings – Part 1**
+
+![Settings Part 1](screenshots/settings-1.png)
+
+**Settings – Part 2**
+
+![Settings Part 2](screenshots/settings-2.png)
+
+
+
+
 ## 👩‍💻 Developer
 
 **Anmariya Nitheen**
@@ -142,3 +191,5 @@ GitHub: [@an-mariya06](https://github.com/an-mariya06)
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+
+
