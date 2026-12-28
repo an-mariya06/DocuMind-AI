@@ -196,6 +196,12 @@ flowchart TD
     D --> B
 ```
 
+## 🌐 Live Demo
+
+**Try DocuMind-AI here:** [Launch DocuMind-AI](https://docu-mind-ai-phi-silk.vercel.app/login)
+
+**Backend:** [Render API](https://documind-ai-2lly.onrender.com)
+
 ## 👩‍💻 Developer
 
 **Anmariya Nitheen**
